@@ -1,0 +1,9 @@
+{
+  "name": "drivemart-vehicle-marketplace",
+  "version": "1.0.0",
+  "description": "Full-stack vehicle buy and sell marketplace built with Node.js, Express and SQLite",
+  "main": "src/server.js",
+  "scripts": {"start":"node src/server.js","dev":"node --watch src/server.js"},
+  "dependencies": {"better-sqlite3":"^11.8.1","express":"^4.21.2"},
+  "engines": {"node":">=20"}
+}
